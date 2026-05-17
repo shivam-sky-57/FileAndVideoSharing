@@ -1,0 +1,28 @@
+# Virtual environment (local packages)
+.venv/
+venv/
+ENV/
+
+# Environment variables (contains sensitive secrets/passwords)
+.env
+*.env
+
+# Databases (Local SQLite database)
+*.db
+*.sqlite3
+
+# Python build and cache artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# IDE / Editor specific settings (looks like you are using PyCharm/IntelliJ)
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
